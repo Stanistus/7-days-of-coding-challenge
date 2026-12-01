@@ -21,6 +21,11 @@ if (age1 < 18){
 }
 
 
+/*
+---if ....else statement----
+What happens if the condition is false? We use else to provide an alternative.
+*/
+
 let age2 = 15;
 
 if (age2 >= 18){
@@ -47,4 +52,12 @@ if (score >= 70){
 }
 
 
+let num = -5;
 
+if (num > 0){
+  console.log("The number is positive.");
+} else if (num === 0){
+  console.log("The number  is 0");
+} else {
+  console.log("The number is negative");
+}
